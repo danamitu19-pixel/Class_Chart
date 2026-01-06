@@ -1,0 +1,64 @@
+/* Layout & Background */
+.app-container {
+  background-color: #222; /* Dark theme to match your screenshot */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  color: white;
+  font-family: sans-serif;
+}
+
+.title {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.generate-btn {
+  background: none;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+/* THE FIX: Putting columns side-by-side */
+.classroom-grid {
+  display: flex; 
+  gap: 60px; /* Space between the three rows of desks */
+  align-items: flex-start;
+}
+
+.desk-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Space between desks vertically */
+}
+
+/* THE DESK: Matches the drawing style */
+.desk-pair {
+  display: flex;
+  width: 160px;
+  height: 50px;
+  border: 1.5px solid black;
+  background-color: #fffde7; /* Pale yellow from image */
+}
+
+.seat {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+/* Middle line for the desk */
+.seat:first-child {
+  border-right: 1.5px solid black;
+}
